@@ -1,16 +1,16 @@
 **CS 457 Fall 2016** 
+
 **Assignment 2**                                        
  
  [[https://github.com/saijyothi9/SRD/blob/master/SRD/UMKC-logo.png]]
 
-
-    **Team Number - 10**
-    **Team Members:**
-      Latha Muddu 
-      SaiJyothi Gudibandi 
-      Swarna Kosaraju
-      Haritha Ichapurapu
-
+**Team Number:10**
+**Team Members:**
+  Latha Muddu
+  SaiJyothi Gudibandi
+  Swarna Kosaraju
+  Haritha Ichapuru   
+    
 **Use Case:** Cloud Library
 
 Design an application that is a Cloud Library. In essence the application must allow you to upload the books and then do basic operations on the document in the application. The operations could include editing the pages, sharing the books to other users. The application must allow users to save their favorite books list and also suggest books to other readers. The functionality of the operations must be done in the form of APIs. Try to use the cloud infrastructure in this application.
@@ -38,13 +38,18 @@ The author first enters valid credentials and logs in to his page.by clicking on
 
 Class diagram is used for describing structure and behavior in the use cases, provides a conceptual model of the system in terms of entities and their relationships, used for requirement capture, end-user interaction. Detailed class diagrams are used for developers. A class diagram depicts classes and their interrelationships.
 
-There are 4 classes 
+There are 4 classes
+ 
 •	Author
+
 •	User
+
 •	Admin
+
 •	Database
 
 **Description:**
+
 •	**Author**
 Attributes: Author id, Author Name, Language.
 Operations: 
@@ -75,7 +80,7 @@ The author, user or the admin can login to their page by entering the valid cred
 
 **Sequence Diagrams**
 
-1.	Suggest Books
+**1.Suggest Books**
 
 [[https://github.com/saijyothi9/SRD/blob/master/SRD/Suggest_book.jpg]]
  
@@ -83,7 +88,7 @@ The author, user or the admin can login to their page by entering the valid cred
 
 The user enters his credentials. The credentials are validated with the database and the user enters the home page if the credentials are correct else a message will be displayed saying that the entered credentials are wrong and enter correct credentials. The user searches for a particular book by entering the book title or the author name. The search will be done with the books available in the database and the search results are produced. Now, the user can add the selected book to favorite book list and view them later. The user can suggest a book to his friends.
 
-**Request Book**
+**2.Request Book**
 
 [[https://github.com/saijyothi9/SRD/blob/master/SRD/1.JPG]]
 
@@ -91,7 +96,7 @@ The user enters his credentials. The credentials are validated with the database
 
 The user enters the credentials and these credentials entered are verified with the database. After entering valid credentials, the user can view the home page. Now, the user can search for a book and if the book is not available in the database, the user can request the librarian for the book.
 
-**Upload Book**
+**3.Upload Book**
 
 [[https://github.com/saijyothi9/SRD/blob/master/SRD/s2.JPG]]
 
