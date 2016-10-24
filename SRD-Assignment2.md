@@ -14,7 +14,7 @@
 
   _Swarna Kosaraju_
 
-  _Haritha Ichapuru   _
+  _Haritha Ichapuru_
    
  
 **Use Case:** Cloud Library
