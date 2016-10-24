@@ -8,13 +8,13 @@
 
 **Team Members:**
   
-  Latha Muddu
+  _Latha Muddu_
 
-  SaiJyothi Gudibandi
+  _SaiJyothi Gudibandi_
 
-  Swarna Kosaraju
+  _Swarna Kosaraju_
 
-  Haritha Ichapuru   
+  _Haritha Ichapuru   _
    
  
 **Use Case:** Cloud Library
