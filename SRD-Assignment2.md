@@ -3,12 +3,13 @@
  [[https://github.com/saijyothi9/SRD/blob/master/SRD/UMKC-logo.png]]
 
 
-                                                                                                     **Team Number - 10**
-                                                                                                     **Team Members:**
-                                                                                                       Latha Muddu 
-                                                                                                       SaiJyothi Gudibandi 
-                                                                                                       Swarna Kosaraju
-                                                                                                       Haritha Ichapurapu
+    **Team Number - 10**
+    **Team Members:**
+      Latha Muddu 
+      SaiJyothi Gudibandi 
+      Swarna Kosaraju
+      Haritha Ichapurapu
+
 **Use Case:** Cloud Library
 
 Design an application that is a Cloud Library. In essence the application must allow you to upload the books and then do basic operations on the document in the application. The operations could include editing the pages, sharing the books to other users. The application must allow users to save their favorite books list and also suggest books to other readers. The functionality of the operations must be done in the form of APIs. Try to use the cloud infrastructure in this application.
