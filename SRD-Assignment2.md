@@ -1,6 +1,6 @@
-**CS 457 Fall 2016** 
+# **CS 457 Fall 2016** 
 
-**Assignment 2**                                        
+## **Assignment 2**                                        
  
  [[https://github.com/saijyothi9/SRD/blob/master/SRD/UMKC-logo.png]]
 
