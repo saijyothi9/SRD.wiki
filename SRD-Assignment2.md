@@ -5,10 +5,15 @@
  [[https://github.com/saijyothi9/SRD/blob/master/SRD/UMKC-logo.png]]
 
 **Team Number:10**
+
 **Team Members:**
+  
   Latha Muddu
+
   SaiJyothi Gudibandi
+
   Swarna Kosaraju
+
   Haritha Ichapuru   
     
 **Use Case:** Cloud Library
