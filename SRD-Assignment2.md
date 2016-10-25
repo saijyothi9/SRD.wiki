@@ -76,6 +76,12 @@ Attributes: Database id, Size.
 Operations:
 Database maintains the user data, maintains author data, availability of books is also maintained and updated in the database, maintains details of the libraries and books available in particular libraries.
 
+•	**Library**
+Attributes: Location, Id
+Operations:
+Library orders books, issues books and collects books from users, maintaining record of
+books in the database.
+
 **Activity Diagram**
 
 [[https://github.com/saijyothi9/SRD/blob/master/SRD/Activity.JPG]] 
