@@ -116,3 +116,5 @@ The user enters the credentials and these credentials entered are verified with 
 
 The Author enters the credentials and it will be validated with the database. The user can view the home page if the credentials entered are correct. The Author can go to the upload book tab and attach the book that he wants to upload. He could upload the book by clicking on upload tab. Now, the author can edit the pages in the book if required. He needs to go to Edit Pages tab and search for the book that he wants to update. After selecting the book, he can edit the pages and the same will be updated in the database. The same book can be shared to his friends if needed by going to share books page.
 
+
+
